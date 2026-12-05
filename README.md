@@ -25,7 +25,7 @@ Sistema para gerenciar o acervo de livros de uma biblioteca, seus leitores e os 
 
 ## Como executar
 1. Instale o JDK 11 ou superior e o Apache NetBeans.
-2. Clone o repositório: `git clone <link-do-repositorio>`
+2. Clone o repositório: `git clone <https://github.com/isabellemelo16-cpu/sistema-biblioteca>`
 3. No NetBeans: File → Open Project e selecione a pasta do projeto.
 4. Execute a classe `visao.TelaPrincipal` (Run File).
 
