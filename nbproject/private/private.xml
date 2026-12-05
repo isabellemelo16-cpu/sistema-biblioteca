@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/excecao/DadosInvalidosException.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/excecao/OperacaoInvalidaException.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Pesquisavel.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Livro.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Leitor.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Aluno.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Professor.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/modelo/Emprestimo.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/controle/Biblioteca.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/visao/PainelLivros.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/visao/PainelLeitores.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/visao/PainelEmprestimos.java</file>
+            <file>file:/C:/Users/isabe/Documents/NetBeansProjects/SistemaBiblioteca/src/visao/TelaPrincipal.java</file>
+        </group>
+    </open-files>
+</project-private>
